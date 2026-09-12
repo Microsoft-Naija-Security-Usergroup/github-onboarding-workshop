@@ -232,6 +232,7 @@
       "governance-compliance-pt2-Ejike-Etolue.md",
       "governance-compliance-pt2-Elu-Emmanuel.md",
       "governance-compliance-pt2-Emunefe Saturday.md",
+      "governance-compliance-pt2-Idowu-Abdulganeey-Olawale.md",
       "governance-compliance-pt2-Marycynthia Okeke-template.md",
       "governance-compliance-pt2-Mathias.Eleluwor.md",
       "governance-compliance-pt2-Oduola Ifeoluwa.md",
@@ -253,6 +254,7 @@
       "azure-storage-security-Abiola-Habeeb.md",
       "azure-storage-security-Ejike-Etolue.md",
       "azure-storage-security-Elu-Emmanuel.md",
+      "azure-storage-security-Idowu-Abdulganeey-Olawale.md.md",
       "azure-storage-security-Marycynthia Okeke.md",
       "azure-storage-security-Mathias-Eleluwor.md",
       "azure-storage-security-Oduola Ifeoluwa.md",
@@ -272,6 +274,7 @@
       "azure-sql-security-Abiola-Habeeb.md",
       "azure-sql-security-Ejike-Etolue.md",
       "azure-sql-security-Elu-Emmanuel.md",
+      "azure-sql-security-Idowu-Abdulganeey-Olawale.md.md",
       "azure-sql-security-Marycynthia-Okeke.md",
       "azure-sql-security-Oduola Ifeoluwa.md",
       "azure-sql-security-berna -namulyowa.md.md",
@@ -290,6 +293,7 @@
       "network-security-Marycynthia Okeke.md",
       "network-security-pt1-Abiola-Habeeb.md",
       "network-security-pt1-Elu-Emmanuel.md",
+      "network-security-pt1-Idowu-Abdulganeey-Olawale.md.md",
       "network-security-pt1-Oduola Ifeoluwa.md",
       "network-security-pt1-ikechukwu-ezeonu.md",
       "network-security-pt1-promise-ibediogwu-ekele.md"
@@ -304,6 +308,7 @@
     "submissions": [
       "network-security-pt2-Abiola-Habeeb.md",
       "network-security-pt2-Elu-Emmanuel.md",
+      "network-security-pt2-Idowu-Abdulganeey-Olawale.md.md",
       "network-security-pt2-promise-ibediogwu-ekele.md"
     ]
   },
@@ -314,6 +319,7 @@
     "date": "29 Aug 2026",
     "status": "upcoming",
     "submissions": [
+      "ai-security-pt1-Idowu-Abdulganeey-Olawale.md.md",
       "ai-security-pt1-promise-ibediogwu-ekele.md"
     ]
   },
@@ -323,7 +329,9 @@
     "title": "AI Security Pt2",
     "date": "5 Sep 2026",
     "status": "upcoming",
-    "submissions": []
+    "submissions": [
+      "ai-security-pt2-Idowu-Abdulganeey-Olawale.md.md"
+    ]
   },
   {
     "num": "11",
