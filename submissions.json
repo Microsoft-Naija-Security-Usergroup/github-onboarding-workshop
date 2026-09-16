@@ -314,6 +314,7 @@
     "date": "29 Aug 2026",
     "status": "upcoming",
     "submissions": [
+      "ai-security-pt1-Elu-Emmanuel.md",
       "ai-security-pt1-promise-ibediogwu-ekele.md"
     ]
   },
@@ -323,7 +324,9 @@
     "title": "AI Security Pt2",
     "date": "5 Sep 2026",
     "status": "upcoming",
-    "submissions": []
+    "submissions": [
+      "ai-security-pt2-Elu-Emmanuel.md"
+    ]
   },
   {
     "num": "11",
